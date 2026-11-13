@@ -1,0 +1,5 @@
+{
+  "name": "SmartDebtManagerPro1",
+  "displayName": "SmartDebtManagerPro_1",
+  "android": {"packageName": "com.smartdebt.app"}
+}
